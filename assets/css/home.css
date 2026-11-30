@@ -5,7 +5,7 @@
    ========================================================== */
 
 :root {
-  --text: #333;
+  --text: #000;   /* body text: black */
   --muted: #5a5a5a;
   --heading: #222;
   --accent: #00274c;       /* Michigan blue: name and section labels */
@@ -94,9 +94,10 @@ body {
   flex: 1 1 auto;
   min-width: 0;
   max-width: 600px;
+  line-height: 22px;   /* 15px text + 7px between lines */
 }
 
-.content p { margin: 0 0 20px; }
+.content p { margin: 0 0 14px; }
 
 /* Section headings ("Working Papers", "Work in Progress"): uppercase navy label + hairline,
    same navy as the name and same size as the body text */
@@ -180,3 +181,18 @@ a:hover { text-decoration: underline; }
   body { padding: 0.4in; font-size: 11pt; color: #222; }
   .profile { position: static; }
 }
+
+/* Paper status line under the author list, e.g. "Submitted" */
+.status { color: #2e6b3f; font-style: italic; }   /* dark green */
+
+/* Per-paper link tags, e.g. [Paper] [NBER] [VoxDev]: regular weight, body size, no stroke */
+.links .tag { color: #333; margin-right: 2px; font-weight: 400; -webkit-text-stroke: 0; }
+
+/* Collapsible abstract, opened by the [Abstract] tag */
+.abstract { margin: -8px 0 14px; padding-left: 12px; border-left: 2px solid var(--rule); color: var(--text); }
+.links .tag:hover { color: var(--paper-link); }
+
+/* Paper titles that wrap onto two lines: 5px between their lines (15px text + 5px).
+   The title becomes its own block, so the line break after it is no longer needed. */
+.content p > strong:first-child { display: block; line-height: 20px; margin-bottom: 1px; }   /* 1px: title-to-authors gap matches the 7px elsewhere */
+.content p > strong:first-child + br { display: none; }

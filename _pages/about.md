@@ -34,21 +34,38 @@ I was previously a research assistant in development economics at the the <a hre
 
 
 **[How Capital Can Increase the Efficiency of Production](https://drive.google.com/file/d/1TpELlg99OMezoANNmSleBn_ras5OxY8u/view)** \
-with [Rob Garlick](https://www.robgarlick.com) and [Kate Orkin](https://sites.google.com/site/kateorkin/home)
+with [Rob Garlick](https://www.robgarlick.com) and [Kate Orkin](https://sites.google.com/site/kateorkin/home) \
+<span class="links"><a href="#" class="tag abs-toggle">Abstract</a> [Paper](/files/how-capital-can-increase-the-efficiency-of-production.pdf){: .tag}</span>
+<!-- Status line, off for now. To show it: add " \" to the end of the links line above and move the span below out of this comment.
+<span class="status">Submitted</span>
+-->
 
-**[Ancient Epics in the Television Age: Religious Identity and the Rise of Hindu Nationalism in India](https://www.nber.org/papers/w33417)** \
-with [Resuf Ahmed](https://resuf.github.io), [Akhila Kovvuri](https://kingcenter.stanford.edu/akhila-kovvuri), [Alessandro Saia](https://sites.google.com/site/asaia9585/alessandro-saia) and [Dean Yang](https://sites.lsa.umich.edu/deanyang)
+<div class="abstract" hidden>We experimentally study the interaction between two canonical barriers to economic development: limited capital and market frictions. In rural Kenya, market frictions distort households' production and consumption decisions. Large unconditional cash transfers allow households to alleviate these distortions, raise capital use and capital intensity, raise labour productivity and labour supply, and ultimately increase the efficiency of their production. These specific patterns are more consistent with frictional capital and labour markets than alternative explanations. Capital injections for households facing frictional markets can thus contribute to economic development by enabling more efficient production, beyond their direct wealth effects.</div>
+
+**[Ancient Epics in the Television Age: Religious Identity and the Rise of Hindu Nationalism in India](/files/ancient-epics-in-the-television-age.pdf)** \
+with [Resuf Ahmed](https://resuf.github.io), [Akhila Kovvuri](https://kingcenter.stanford.edu/akhila-kovvuri), [Alessandro Saia](https://sites.google.com/site/asaia9585/alessandro-saia) and [Dean Yang](https://sites.lsa.umich.edu/deanyang) \
+<span class="links"><a href="#" class="tag abs-toggle">Abstract</a> [Paper](/files/ancient-epics-in-the-television-age.pdf){: .tag} [NBER](https://www.nber.org/papers/w33417){: .tag} [VoxDev](https://voxdev.org/topic/institutions-political-economy/sunday-morning-broadcast-changed-indian-democracy){: .tag}</span>
+
+<div class="abstract" hidden>How does strengthened religious identity affect society and politics? We study the impact of “Ramayan,” the massively popular televised version of the Hindu epic. We conduct difference-in-differences analyses, measuring Ramayan exposure with TV signal strength in Indian localities at the time of airing in 1987. Localities with higher Ramayan exposure saw persistently strengthened Hindu religious identity, measured by the names given to newborns; increases in Hindu-Muslim communal violence during the Hindu-nationalist mobilization of the early 1990s; and longer-run increases in electoral success for the Hindu nationalist Bharatiya Janata Party. A battery of tests indicates these effects reflect exposure to Ramayan specifically, rather than television generally. Areas with greater exposure also saw increased presence of Hindu religious schools, a potential channel behind the long-run persistence of effects.</div>
 
 **[Payment Infrastructure and Policy Effectiveness: Evidence from Public Programs in Togo](https://www.dropbox.com/scl/fi/izul5wcrcbmhlpcb9gfyp/togo_payment.pdf?rlkey=qvgdq9ojnbku7kxkzv9sku2ft&st=wcsckc86&raw=1)** \
-with [Axel Eizmendi-Larrinaga](https://sites.google.com/view/axeleizmendi/), [Deivy Houeix](https://houeix.github.io) and [Toni Oki](https://www.hks.harvard.edu/centers/cid/about-cid/people/phd-affiliates/toni-oki)
+with [Axel Eizmendi-Larrinaga](https://sites.google.com/view/axeleizmendi/), [Deivy Houeix](https://houeix.github.io) and [Toni Oki](https://www.hks.harvard.edu/centers/cid/about-cid/people/phd-affiliates/toni-oki) \
+<span class="links"><a href="#" class="tag abs-toggle">Abstract</a> [Paper](/files/payment-infrastructure-and-policy-effectiveness.pdf){: .tag}</span>
 
-[This is a comment]: # *Abstract* : Most people in sub-Saharan Africa still lack access to electricity, despite rural electrification being a policy priority. We provide evidence that high transaction costs, particularly transportation expenses to access mobile money agents for bill payments, are a key friction for rural households. In rural Togo, these costs account for 28% of solar electricity-related expenditures, rising to 43% in more remote areas. To assess the impact of transaction costs on policy outcomes, we analyze the staggered rollout of two nationwide policies in Togo in 2019: a solar home system subsidy and an expansion of mobile money agents. The subsidy, which nearly halves electricity prices, more than doubles adoption rates. However, the effects vary significantly: households with lower transaction costs—those with direct access to mobile money agents—adopt at much higher rates and decrease the number of payments they make in response to the price reduction. The mobile money agent expansion led to nearly a threefold increase in adoption, an effect similar to that of the subsidy. By reducing transaction costs, these policies enable bulk purchases and lessen the need for frequent payments. Our findings highlight the complementary roles of subsidies and financial inclusion in improving rural electrification and access to essential services.
+<div class="abstract" hidden>Public programs in lower-income countries are increasingly delivered through digital payments, but rural economic life still runs on cash. Households must convert cash into digital money to pay, or a digital transfer into cash to spend it, and either conversion requires a trip to an agent. We show that this last-mile problem is costly enough to weaken policy effectiveness. In rural Togo, the transport cost alone of reaching an agent amounts to 19% of what the median customer pays each month for pay-as-you-go solar electricity. Exploiting the staggered rollout of a nationwide solar subsidy, we find its effect on adoption is nearly three times larger where an agent is within walking distance. A subsequent government-led agent expansion initiative raises adoption by as much as this differential, consistent with complementarity and isolating the role of payment access from potential confounders. The same friction, now on the cash-out side, attenuates the effects of Togo’s emergency cash transfers, delivered digitally through the same agents. Since operators place agents by transaction volume and public programs often target underserved, low-volume areas, this wedge between private and social returns suggests a role for public investment in payment infrastructure.</div>
+
 
 **[Guarantor Networks, Financial Contagion and Systemic Risk: Evidence from Kenya](https://drive.google.com/file/d/1utIkgrPoCgvZxMk5RwQk13UxuYtrzhdT/view)** \
-with [Kevin Carney](https://www.kevin-carney.com) and [Joshua Deutschmann](https://jwdeutschmann.com)
+with [Kevin Carney](https://www.kevin-carney.com) and [Joshua Deutschmann](https://jwdeutschmann.com) \
+<span class="links"><a href="#" class="tag abs-toggle">Abstract</a> [Paper](/files/guarantor-networks-financial-contagion-and-systemic-risk.pdf){: .tag}</span>
+
+<div class="abstract" hidden>Social ties underpin much of formal and informal finance in low- and middle-income countries. One concern about the use of social ties to secure loans is the potential for coordinated or strategic behavior to cause defaults to cascade. In this paper, we provide a novel characterization of the network defined by loan guarantees in a financial cooperative in Kenya. The network is highly interconnected, with most members forming a single large connected component. We then study how production shocks propagate through this network. We find that production shocks increase the likelihood of loan nonperformance both directly, for the shocked borrower, and indirectly, for borrowers connected to them through guarantee ties. Because the network is densely connected, these indirect effects aggregate to a sizeable share of the total short-term repayment impact of a shock. We complement these causal estimates with a model of financial contagion that distinguishes correlated shocks from network cascades, and use it to quantify the SACCO’s exposure to systemic risk. These findings highlight a trade-off between expanding credit access through social collateral and containing systemic risk.</div>
 
 **[Shareable Technologies and Role Models in Education: Experimental Evidence on Social Network Spillovers in Togo](https://drive.google.com/file/d/1pHK_2zjm07Gcvb51gsomE4YrbjJQ9flH/view?usp=sharing)** \
-with [Axel Eizmendi-Larrinaga](https://sites.google.com/view/axeleizmendi/)
+with [Axel Eizmendi-Larrinaga](https://sites.google.com/view/axeleizmendi/) \
+<span class="links"><a href="#" class="tag abs-toggle">Abstract</a> [Paper](/files/shareable-technologies-and-role-models-in-education.pdf){: .tag} [AEA Registry](https://www.socialscienceregistry.org/trials/13690){: .tag}</span>
+
+<div class="abstract" hidden>Low performance on high-stakes school-leaving examinations is a central bottleneck to secondary school completion in low-income countries. We experimentally evaluate two margins through which exam performance may improve in impoverished rural settings: psychological activation through role model exposure and access to a shareable educational technology — portable solar lamps. In the two weeks preceding Togo’s secondary school graduation exams, 320 rural students were randomised to watch either an inspirational film or a placebo; a subset additionally received a lamp. Leveraging baseline social network data and estimators that account for interference, we identify substantial direct and spillover effects of lamp access. Students assigned a lamp, as well as peers in their pre-existing social network, increase strong pass rates — the threshold conferring automatic certification and university eligibility — by approximately 11 percentage points. Role model exposure alone has no effect on strong pass rates but raises marginal pass rates by a comparable magnitude; we find no evidence of complementarity. We document that lamp access expanded study networks, validating the causal chain from lamp provision through peer studying to improved performance, while the mechanisms underlying the role model effect are less precisely identified, with suggestive evidence of strengthened self-efficacy.</div>
 
 ---
 # Work in Progress
@@ -65,7 +82,6 @@ with [Guy Michaels](https://personal.lse.ac.uk/michaels), [Matthew Sharp](https:
 with [Adam Storeygard](https://sites.google.com/site/adamstoreygard), [Axel Eizmendi-Larrinaga](https://sites.google.com/view/axeleizmendi/) and [Kazuki Motohashi](https://kazukimotohashi.github.io)
 
 
-
 <!---
 ---
 # Completed Research
@@ -78,8 +94,6 @@ with [Patrick McSharry](http://www.mcsharry.net), Felix Bachofer, Andreas Braun 
 
 *Abstract:* Property valuation models can achieve mass valuation transparently and cheaply. This paper
 develops a number of property valuation models for Kigali, Rwanda, and tests them on a unique dataset combining remote sensing data and infrastructure and amenities data for properties in Kigali, with sales transaction data for 2015. We use a machine learning approach, Minimum Redundancy Maximum Relevance, to select from 511 features those that minimise ten-fold cross validated Mean Absolute Error. Cross validated diagnostics are used to eliminate overfitting given that our goal is to generate a model that can be used to extrapolate value estimates out of sample.
-
-
 
 
   \

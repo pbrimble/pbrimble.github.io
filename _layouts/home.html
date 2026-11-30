@@ -45,5 +45,15 @@
       {{ content }}
     </main>
   </div>
+  <script>
+    // [Abstract] tags show/hide the abstract that follows the paper's paragraph
+    document.addEventListener("click", function (e) {
+      var t = e.target.closest(".abs-toggle");
+      if (!t) return;
+      e.preventDefault();
+      var box = t.closest("p").nextElementSibling;
+      if (box && box.classList.contains("abstract")) box.hidden = !box.hidden;
+    });
+  </script>
 </body>
 </html>
