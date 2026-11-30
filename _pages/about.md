@@ -21,7 +21,7 @@ redirect_from:
 
 Welcome! I am an economics PhD student at the University of Michigan. My research focuses on topics in development economics.
 
-I was born and raised in Thailand before finishing secondary school in Cambodia. After completing a BA at the University of Cambridge and an MPhil at the University of Oxford, I worked as an economic adviser to the Government of Rwanda.
+I was born and raised in Thailand before finishing secondary school in Cambodia. After completing a BA at the University of Cambridge and an MPhil at the University of Oxford, I worked as an economic adviser to the Government of Rwanda. Since then, I have worked on research projects and fieldwork in Brazil, Cambodia, India, Kenya, Rwanda, Thailand, Togo and Uganda. All of these experiences have significantly shaped my research interests.
 
 Please feel free to reach out to me at [pbrimble@umich.edu](mailto:pbrimble@umich.edu).
 
