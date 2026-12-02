@@ -35,10 +35,8 @@ I was previously a research assistant in development economics at the the <a hre
 
 **[How Capital Can Increase the Efficiency of Production](https://drive.google.com/file/d/1TpELlg99OMezoANNmSleBn_ras5OxY8u/view)** \
 with [Rob Garlick](https://www.robgarlick.com) and [Kate Orkin](https://sites.google.com/site/kateorkin/home) \
-<span class="links"><a href="#" class="tag abs-toggle">Abstract</a> [Paper](/files/how-capital-can-increase-the-efficiency-of-production.pdf){: .tag}</span>
-<!-- Status line, off for now. To show it: add " \" to the end of the links line above and move the span below out of this comment.
+<span class="links"><a href="#" class="tag abs-toggle">Abstract</a> [Paper](/files/how-capital-can-increase-the-efficiency-of-production.pdf){: .tag}</span> \
 <span class="status">Submitted</span>
--->
 
 <div class="abstract" hidden>We experimentally study the interaction between two canonical barriers to economic development: limited capital and market frictions. In rural Kenya, market frictions distort households' production and consumption decisions. Large unconditional cash transfers allow households to alleviate these distortions, raise capital use and capital intensity, raise labour productivity and labour supply, and ultimately increase the efficiency of their production. These specific patterns are more consistent with frictional capital and labour markets than alternative explanations. Capital injections for households facing frictional markets can thus contribute to economic development by enabling more efficient production, beyond their direct wealth effects.</div>
 
