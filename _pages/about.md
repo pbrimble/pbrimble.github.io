@@ -48,7 +48,8 @@ with [Resuf Ahmed](https://resuf.github.io), [Akhila Kovvuri](https://kingcenter
 
 **[Payment Infrastructure and Policy Effectiveness: Evidence from Public Programs in Togo](https://www.dropbox.com/scl/fi/izul5wcrcbmhlpcb9gfyp/togo_payment.pdf?rlkey=qvgdq9ojnbku7kxkzv9sku2ft&st=wcsckc86&raw=1)** \
 with [Axel Eizmendi-Larrinaga](https://sites.google.com/view/axeleizmendi/), [Deivy Houeix](https://houeix.github.io) and [Toni Oki](https://www.hks.harvard.edu/centers/cid/about-cid/people/phd-affiliates/toni-oki) \
-<span class="links"><a href="#" class="tag abs-toggle">Abstract</a> [Paper](/files/payment-infrastructure-and-policy-effectiveness.pdf){: .tag}</span>
+<span class="links"><a href="#" class="tag abs-toggle">Abstract</a> [Paper](/files/payment-infrastructure-and-policy-effectiveness.pdf){: .tag}</span> \
+<span class="status">Submitted</span>
 
 <div class="abstract" hidden>Public programs are increasingly delivered digitally, but they can be less effective where households transact in cash and payment infrastructure is limited. In rural Togo, reaching a mobile money agent to convert cash costs the median solar customer 23% of the monthly electricity price. Solar subsidies raised adoption nearly three times as much within walking distance of an agent. A government-led agent expansion into unserved villages closed this gap, isolating the causal role of payment access. Emergency cash transfers improved financial outcomes more where agents were closer. Private agent entry left most villages unserved, suggesting a role for public investment.</div>
 
